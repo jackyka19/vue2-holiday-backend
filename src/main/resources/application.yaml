@@ -6,9 +6,13 @@ spring:
     name: vue2-holiday-backend
   datasource:
     url: jdbc:mysql://localhost:3306/carstore_project?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=utf8
-    username: root
-    password: root
+    username: ENC(Y8HKjcGvdqCq4D5tiEkiBUQcGxA2Do38J4uUGNcilndaN+OHyVFlIT7fn1aqz5qH)
+    password: ENC(haPnG9srei4NQFVXzO00wz47Umc5uDDo+CmtAOJKsw73qtL3PXRgrDxqFuOykzFF)
     driver-class-name: com.mysql.cj.jdbc.Driver
+
+jasypt:
+  encryptor:
+    algorithm: PBEWITHHMACSHA512ANDAES_128
 
 mybatis:
   mapper-locations: classpath:mapper/*.xml
